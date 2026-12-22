@@ -1,0 +1,249 @@
+:root {
+    font-family: "Segoe UI", Arial, sans-serif;
+    color: #443355;
+    background: #f6f1ff;
+    color-scheme: light;
+    font-synthesis: none;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    min-width: 320px;
+    min-height: 100vh;
+    background: linear-gradient( 135deg, #eee4ff 0%, #f9f5ff 55%, #fff4ce 100% );
+}
+
+#root {
+    width: 100%;
+    min-height: 100vh;
+    padding: 40px 24px;
+}
+
+main {
+    width: 100%;
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 36px;
+    background: #ffffff;
+    border: 1px solid #eee4fa;
+    border-radius: 24px;
+    box-shadow: 0 12px 40px rgba(100, 65, 145, 0.09);
+}
+
+/* Headings */
+
+h1 {
+    margin: 0 0 32px;
+    color: #633b96;
+    font-size: 32px;
+    font-weight: 750;
+    letter-spacing: -1px;
+}
+
+h2 {
+    color: #7653a3;
+    font-size: 20px;
+    margin: 28px 0 18px;
+    font-weight: 650;
+}
+
+/* Student form */
+
+form {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    flex-wrap: wrap;
+    padding: 22px;
+    background: #f7f2ff;
+    border: 1px solid #e8dcfa;
+    border-radius: 16px;
+}
+
+input {
+    flex: 1;
+    min-width: 150px;
+    width: 100%;
+    padding: 13px 15px;
+    font-family: inherit;
+    font-size: 14px;
+    color: #443355;
+    background: #ffffff;
+    border: 1px solid #ddd0ef;
+    border-radius: 10px;
+    outline: none;
+    transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+    input::placeholder {
+        color: #91849e;
+    }
+
+    input:focus {
+        border-color: #aa86e1;
+        box-shadow: 0 0 0 3px #e5d6fc;
+    }
+
+/* Buttons */
+
+button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 11px 16px;
+    border: none;
+    border-radius: 10px;
+    font-family: inherit;
+    font-weight: 650;
+    font-size: 13px;
+    cursor: pointer;
+    transition: background 0.2s, transform 0.15s;
+}
+
+    button:hover {
+        transform: translateY(-1px);
+    }
+
+    button:active {
+        transform: translateY(0);
+    }
+
+    button:focus-visible {
+        outline: 3px solid #a885da;
+        outline-offset: 3px;
+    }
+
+form button[type="submit"] {
+    background: #d8c1f7;
+    color: #503080;
+    padding: 13px 20px;
+}
+
+    form button[type="submit"]:hover {
+        background: #c7a7ee;
+    }
+
+form button[type="button"] {
+    background: #fff0bb;
+    color: #785e21;
+}
+
+/* Student table */
+
+table {
+    width: 100%;
+    border: none;
+    border-collapse: separate;
+    border-spacing: 0;
+    overflow: hidden;
+    border-radius: 14px;
+    font-size: 14px;
+}
+
+thead {
+    background: #fff0b8;
+}
+
+th {
+    padding: 17px 14px;
+    color: #765b24;
+    text-align: left;
+    font-weight: 700;
+    border: none;
+}
+
+td {
+    padding: 16px 14px;
+    border: none;
+    border-bottom: 1px solid #eee7f4;
+    color: #524161;
+}
+
+tbody tr:nth-child(even) {
+    background: #faf7ff;
+}
+
+tbody tr:hover {
+    background: #f1e7ff;
+}
+
+td:last-child {
+    white-space: nowrap;
+}
+
+/* Edit button */
+
+td button:first-of-type {
+    background: #e5d6fa;
+    color: #633b96;
+    margin-right: 8px;
+}
+
+    td button:first-of-type:hover {
+        background: #d3bcf4;
+    }
+
+/* Delete button */
+
+td button:last-of-type {
+    background: #ffedb5;
+    color: #805c1e;
+}
+
+    td button:last-of-type:hover {
+        background: #ffe28e;
+    }
+
+/* Feedback messages */
+
+main > p {
+    padding: 14px 16px;
+    background: #f6edff;
+    color: #684595;
+    border-radius: 10px;
+    font-size: 14px;
+    border-left: 4px solid #b596e5;
+}
+
+/* Responsive layout */
+
+@media (max-width: 768px) {
+    #root {
+        padding: 20px 12px;
+    }
+
+    main {
+        padding: 20px;
+        border-radius: 18px;
+    }
+
+    h1 {
+        font-size: 25px;
+    }
+
+    form {
+        flex-direction: column;
+        align-items: stretch;
+        padding: 16px;
+    }
+
+        input,
+        form button {
+            width: 100%;
+        }
+
+    table {
+        display: block;
+        overflow-x: auto;
+    }
+
+    th,
+    td {
+        padding: 12px;
+        white-space: nowrap;
+    }
+}
